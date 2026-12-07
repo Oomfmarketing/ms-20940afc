@@ -3540,7 +3540,20 @@
       "gross_eur": 89.0,
       "orders": 1,
       "record_count": 1
+    },
+    "2026-12-06": {
+      "by_country": {},
+      "by_product": {
+        "Day Trip from Helsinki: Chappe, Raseborg Museum & Fiskars Village": {
+          "eur": 198.0,
+          "orders": 1
+        }
+      },
+      "cancellations": 0,
+      "gross_eur": 198.0,
+      "orders": 1,
+      "record_count": 1
     }
   },
-  "updated": "2026-12-06T13:08:46Z"
+  "updated": "2026-12-07T14:57:59Z"
 }
