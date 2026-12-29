@@ -3786,7 +3786,20 @@
       "gross_eur": 115.0,
       "orders": 1,
       "record_count": 1
+    },
+    "2026-12-28": {
+      "by_country": {},
+      "by_product": {
+        "Day Excursion from Helsinki to Pukstaavi and Emil Wikstr\u00f6m\u2019s Visavuori": {
+          "eur": 218.0,
+          "orders": 1
+        }
+      },
+      "cancellations": 0,
+      "gross_eur": 218.0,
+      "orders": 1,
+      "record_count": 1
     }
   },
-  "updated": "2026-12-28T12:55:31Z"
+  "updated": "2026-12-29T12:13:51Z"
 }
