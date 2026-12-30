@@ -3799,7 +3799,28 @@
       "gross_eur": 218.0,
       "orders": 1,
       "record_count": 1
+    },
+    "2026-12-29": {
+      "by_country": {},
+      "by_product": {
+        "Day Excursion from Helsinki to Pukstaavi and Emil Wikstr\u00f6m\u2019s Visavuori": {
+          "eur": 218.0,
+          "orders": 2
+        },
+        "Day Trip from Helsinki: Chappe, Raseborg Museum & Fiskars Village": {
+          "eur": 198.0,
+          "orders": 2
+        },
+        "Day Trip from Helsinki: Stories of Porvoo Old Town": {
+          "eur": 89.0,
+          "orders": 1
+        }
+      },
+      "cancellations": 0,
+      "gross_eur": 505.0,
+      "orders": 5,
+      "record_count": 5
     }
   },
-  "updated": "2026-12-29T12:13:51Z"
+  "updated": "2026-12-30T11:42:41Z"
 }
